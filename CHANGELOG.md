@@ -17,6 +17,10 @@ open a section for it — `tests/test_version.py` asserts the literals agree wit
 and with a matching heading here, but it cannot tell you that a merged change went
 unreleased.
 
+- The report downloads use Shiny's `render.download_button` in place of the deprecated
+  `render.download`; what they produce is unchanged. The `app` extra now requires Shiny 1.7,
+  the first version that has it (was 1.0).
+
 ---
 
 ## [0.12.0] — 2026-09-30
