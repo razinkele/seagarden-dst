@@ -24,7 +24,7 @@ test = ["pytest>=8", "pytest-cov>=4.1"]
 
 # Web app runtime. The core needs none of these.
 app = [
-  "shiny>=1.0",
+  "shiny>=1.7",
   "pandas>=2.1",     # scenario comparison tables
 ]
 

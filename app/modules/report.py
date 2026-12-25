@@ -194,12 +194,12 @@ def report_server(input, output, session, state) -> None:  # noqa: A002
             state.assessment.get(), state.forcing.get(), today=date.today(), tr=state.translator()
         )
 
-    @render.download(filename=lambda: f"seagarden-dst-{date.today().isoformat()}.txt")
+    @render.download_button(filename=lambda: f"seagarden-dst-{date.today().isoformat()}.txt")
     def download_txt():
         yield render_report(
             state.assessment.get(), state.forcing.get(), today=date.today(), tr=state.translator()
         )
 
-    @render.download(filename=lambda: f"seagarden-dst-{date.today().isoformat()}.json")
+    @render.download_button(filename=lambda: f"seagarden-dst-{date.today().isoformat()}.json")
     def download_json():
         yield export_json(state.assessment.get(), state.translator())
